@@ -11,6 +11,11 @@
 [![Python](https://img.shields.io/badge/python-conda-161b22?style=flat-square)](environment.yml)
 
 > [!NOTE]
+> **This is the code behind the 2022 paper, archived in December 2026 and no longer maintained.** It reads Twitter through the API access of 2021–2022 and pins libraries from that time, so expect to adapt it before it runs.
+>
+> 2022 年論文的配套程式碼，2026 年 12 月封存，不再維護。
+
+> [!NOTE]
 > Paper: *DeepTrust: A Reliable Financial Knowledge Retrieval Framework For Explaining Extreme Pricing Anomalies*, Pok Wah Chan, arXiv:2203.08144 (2022). [Read it on arXiv](https://arxiv.org/abs/2203.08144).
 
 ## How it works
